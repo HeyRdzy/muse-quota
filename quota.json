@@ -4,8 +4,8 @@
   "weekly_remaining_pct": 0.0,
   "reset_at": "2026-12-14T06:06:00+07:00",
   "reset_display": "Dec 14 at 6:06 AM WIB",
-  "additional_used_pct": 11.0,
-  "additional_left": "2.6B tokens",
-  "updated_at": "2026-12-13T14:04:30.737314+07:00",
-  "source_status_raw": "The user does not have a subscription.\nUsage: 100% of free weekly limit.\nWeekly limit resets Dec 14 at 6:06 AM WIB\nAdditional tokens: 11% used (2.6B tokens left)"
+  "additional_used_pct": 7.0,
+  "additional_left": "4.6B tokens",
+  "updated_at": "2026-12-13T17:04:35.820030+07:00",
+  "source_status_raw": "The user does not have a subscription.\nUsage: 100% of free weekly limit.\nWeekly limit resets Dec 14 at 6:06 AM WIB\nAdditional tokens: 7% used (4.6B tokens left)"
 }
