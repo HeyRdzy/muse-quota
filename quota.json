@@ -1,11 +1,11 @@
 {
   "plan": "Free",
-  "weekly_used_pct": 6.0,
-  "weekly_remaining_pct": 94.0,
+  "weekly_used_pct": 7.0,
+  "weekly_remaining_pct": 93.0,
   "reset_at": "2026-12-21T06:07:00+07:00",
   "reset_display": "Dec 21 at 6:07 AM WIB",
   "additional_used_pct": 7.0,
   "additional_left": "4.6B tokens",
-  "updated_at": "2026-12-14T08:04:30.475056+07:00",
-  "source_status_raw": "The user does not have a subscription.\nUsage: 6% of free weekly limit.\nWeekly limit resets Dec 21 at 6:07 AM WIB\nAdditional tokens: 7% used (4.6B tokens left)"
+  "updated_at": "2026-12-14T11:04:31.725813+07:00",
+  "source_status_raw": "The user does not have a subscription.\nUsage: 7% of free weekly limit.\nWeekly limit resets Dec 21 at 6:07 AM WIB\nAdditional tokens: 7% used (4.6B tokens left)"
 }
